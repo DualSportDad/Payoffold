@@ -1,0 +1,331 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1F43400169AE51A680414283 /* NotificationHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89E684D6762B5D9F9CEE3C2A /* NotificationHelper.swift */; };
+		288147C70DFF578C9A45DEAD /* ReportsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 383DB3E646135F0B99A39AEE /* ReportsView.swift */; };
+		6EEEF1E236B65F4E8C871228 /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3915AEA474450128A0FF229 /* ShareSheet.swift */; };
+		700B209DAD815B12AD4EF74F /* CloudSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C78EA883F16652BDA58679F5 /* CloudSyncService.swift */; };
+		7644A1D8A707571AAFEBE3BF /* RestockScannerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60A865868BFA5FB192998F18 /* RestockScannerSheet.swift */; };
+		79DE3A2971385FC79E85A838 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = F79FC54E85635FC7ADA26D66 /* Models.swift */; };
+		85322E78F7B55A458E0E8077 /* ScheduleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC8EB8A1B89C583AA073D3D5 /* ScheduleView.swift */; };
+		855976F16CC05E63B595782E /* ChartsSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53996E3E8DD758C7979517EC /* ChartsSectionView.swift */; };
+		92BB2C7DBC805E4FBEB42410 /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18B197E74B535B71AE5C4583 /* RegisterView.swift */; };
+		9378472D043850EBAA6770AC /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0968B378D883550FB0FE68E4 /* SettingsView.swift */; };
+		9980A49D31A0595DA04E1308 /* BarcodeScannerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB029444084C5041A33B2708 /* BarcodeScannerSheet.swift */; };
+		9B95EF4FFE1E506A90C59FE4 /* PayoffApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 976D96431D1C545B90B28B2D /* PayoffApp.swift */; };
+		9BC15DD053F85466BF6CD0E4 /* InventoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 874792A6F1C1551F946003C1 /* InventoryView.swift */; };
+		E1AA58DCF99A5EF981610FBA /* CartCheckoutSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16B4A41EDF65533B93CD66D0 /* CartCheckoutSheet.swift */; };
+		E57412D8C2375FA9AB2E38F3 /* POSStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EF4AFCF5ABF5859963E2FBD /* POSStore.swift */; };
+		F49485DC8D7656758AF4791D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 532FC90AAE5853BBB0CC600D /* ContentView.swift */; };
+		AA11BB22CC33DD44EE55FF02 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA11BB22CC33DD44EE55FF01 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0968B378D883550FB0FE68E4 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		0E20B94743FF59DCB4E92BD1 /* Payoff.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Payoff.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		16B4A41EDF65533B93CD66D0 /* CartCheckoutSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartCheckoutSheet.swift; sourceTree = "<group>"; };
+		18B197E74B535B71AE5C4583 /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
+		383DB3E646135F0B99A39AEE /* ReportsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportsView.swift; sourceTree = "<group>"; };
+		4EF4AFCF5ABF5859963E2FBD /* POSStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = POSStore.swift; sourceTree = "<group>"; };
+		532FC90AAE5853BBB0CC600D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		53996E3E8DD758C7979517EC /* ChartsSectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartsSectionView.swift; sourceTree = "<group>"; };
+		60A865868BFA5FB192998F18 /* RestockScannerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestockScannerSheet.swift; sourceTree = "<group>"; };
+		874792A6F1C1551F946003C1 /* InventoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryView.swift; sourceTree = "<group>"; };
+		89E684D6762B5D9F9CEE3C2A /* NotificationHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationHelper.swift; sourceTree = "<group>"; };
+		976D96431D1C545B90B28B2D /* PayoffApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PayoffApp.swift; sourceTree = "<group>"; };
+		A3915AEA474450128A0FF229 /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSheet.swift; sourceTree = "<group>"; };
+		AB029444084C5041A33B2708 /* BarcodeScannerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarcodeScannerSheet.swift; sourceTree = "<group>"; };
+		AC8EB8A1B89C583AA073D3D5 /* ScheduleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleView.swift; sourceTree = "<group>"; };
+		C78EA883F16652BDA58679F5 /* CloudSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudSyncService.swift; sourceTree = "<group>"; };
+		F79FC54E85635FC7ADA26D66 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		AA11BB22CC33DD44EE55FF01 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		537F2F14F4E65351832E1EF1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		19DB42E7D2DE5F8DA177B509 = {
+			isa = PBXGroup;
+			children = (
+				754435F1F1375D85A49E2713 /* Payoff */,
+				E561D5F59C685809B9112320 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		754435F1F1375D85A49E2713 /* Payoff */ = {
+			isa = PBXGroup;
+			children = (
+				AB029444084C5041A33B2708 /* BarcodeScannerSheet.swift */,
+				16B4A41EDF65533B93CD66D0 /* CartCheckoutSheet.swift */,
+				53996E3E8DD758C7979517EC /* ChartsSectionView.swift */,
+				C78EA883F16652BDA58679F5 /* CloudSyncService.swift */,
+				532FC90AAE5853BBB0CC600D /* ContentView.swift */,
+				874792A6F1C1551F946003C1 /* InventoryView.swift */,
+				F79FC54E85635FC7ADA26D66 /* Models.swift */,
+				89E684D6762B5D9F9CEE3C2A /* NotificationHelper.swift */,
+				4EF4AFCF5ABF5859963E2FBD /* POSStore.swift */,
+				18B197E74B535B71AE5C4583 /* RegisterView.swift */,
+				383DB3E646135F0B99A39AEE /* ReportsView.swift */,
+				60A865868BFA5FB192998F18 /* RestockScannerSheet.swift */,
+				AC8EB8A1B89C583AA073D3D5 /* ScheduleView.swift */,
+				0968B378D883550FB0FE68E4 /* SettingsView.swift */,
+				A3915AEA474450128A0FF229 /* ShareSheet.swift */,
+				976D96431D1C545B90B28B2D /* PayoffApp.swift */,
+				AA11BB22CC33DD44EE55FF01 /* Assets.xcassets */,
+			);
+			path = Payoff;
+			sourceTree = "<group>";
+		};
+		E561D5F59C685809B9112320 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0E20B94743FF59DCB4E92BD1 /* Payoff.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		371522B60FC95261883F3FE8 /* Payoff */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A903F475F3D55AFBA2069E8 /* Build configuration list for PBXNativeTarget "Payoff" */;
+			buildPhases = (
+				E679EE06F3575919898466A3 /* Sources */,
+				537F2F14F4E65351832E1EF1 /* Frameworks */,
+				6BECA3D31B0C5EC99C34A560 /* Resources */,
+				AA11BB22CC33DD44EE55FF03 /* Bump Build Number */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Payoff;
+			productName = Payoff;
+			productReference = 0E20B94743FF59DCB4E92BD1 /* Payoff.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DDB381BF762D51BBA29F9E58 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				ORGANIZATIONNAME = Payoff;
+				TargetAttributes = {
+					371522B60FC95261883F3FE8 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = A84C6541066A561BB10F90FD /* Build configuration list for PBXProject "Payoff" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 19DB42E7D2DE5F8DA177B509;
+			productRefGroup = E561D5F59C685809B9112320 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				371522B60FC95261883F3FE8 /* Payoff */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6BECA3D31B0C5EC99C34A560 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA11BB22CC33DD44EE55FF02 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		AA11BB22CC33DD44EE55FF03 /* Bump Build Number */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
+			);
+			name = "Bump Build Number";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Only on Archive: bump CURRENT_PROJECT_VERSION in the project and stamp it into this build.\nif [ \"$ACTION\" != \"install\" ]; then exit 0; fi\nNEXT=$(( CURRENT_PROJECT_VERSION + 1 ))\nsed -i '' -E \"s/CURRENT_PROJECT_VERSION = [0-9]+;/CURRENT_PROJECT_VERSION = ${NEXT};/g\" \"${PROJECT_FILE_PATH}/project.pbxproj\"\n/usr/libexec/PlistBuddy -c \"Set :CFBundleVersion ${NEXT}\" \"${TARGET_BUILD_DIR}/${INFOPLIST_PATH}\"\necho \"Build number bumped to ${NEXT}\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E679EE06F3575919898466A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9980A49D31A0595DA04E1308 /* BarcodeScannerSheet.swift in Sources */,
+				E1AA58DCF99A5EF981610FBA /* CartCheckoutSheet.swift in Sources */,
+				855976F16CC05E63B595782E /* ChartsSectionView.swift in Sources */,
+				700B209DAD815B12AD4EF74F /* CloudSyncService.swift in Sources */,
+				F49485DC8D7656758AF4791D /* ContentView.swift in Sources */,
+				9BC15DD053F85466BF6CD0E4 /* InventoryView.swift in Sources */,
+				79DE3A2971385FC79E85A838 /* Models.swift in Sources */,
+				1F43400169AE51A680414283 /* NotificationHelper.swift in Sources */,
+				E57412D8C2375FA9AB2E38F3 /* POSStore.swift in Sources */,
+				92BB2C7DBC805E4FBEB42410 /* RegisterView.swift in Sources */,
+				288147C70DFF578C9A45DEAD /* ReportsView.swift in Sources */,
+				7644A1D8A707571AAFEBE3BF /* RestockScannerSheet.swift in Sources */,
+				85322E78F7B55A458E0E8077 /* ScheduleView.swift in Sources */,
+				9378472D043850EBAA6770AC /* SettingsView.swift in Sources */,
+				6EEEF1E236B65F4E8C871228 /* ShareSheet.swift in Sources */,
+				9B95EF4FFE1E506A90C59FE4 /* PayoffApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		6CCD2AFADB7B55E8BCE48D72 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9A34359BF23D5401BF31E70C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				DEVELOPMENT_TEAM = P643M973F6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Payoff;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Scan product barcodes for register and inventory.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 6.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.payoffpos.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BD25B2BD91BB5BDAAB4E5167 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				DEVELOPMENT_TEAM = P643M973F6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Payoff;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Scan product barcodes for register and inventory.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 6.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.payoffpos.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E664DCD1AABB5329BA2F0DBE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A903F475F3D55AFBA2069E8 /* Build configuration list for PBXNativeTarget "Payoff" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9A34359BF23D5401BF31E70C /* Debug */,
+				BD25B2BD91BB5BDAAB4E5167 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A84C6541066A561BB10F90FD /* Build configuration list for PBXProject "Payoff" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E664DCD1AABB5329BA2F0DBE /* Debug */,
+				6CCD2AFADB7B55E8BCE48D72 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DDB381BF762D51BBA29F9E58 /* Project object */;
+}
