@@ -20,10 +20,10 @@
 		9980A49D31A0595DA04E1308 /* BarcodeScannerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB029444084C5041A33B2708 /* BarcodeScannerSheet.swift */; };
 		9B95EF4FFE1E506A90C59FE4 /* PayoffApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 976D96431D1C545B90B28B2D /* PayoffApp.swift */; };
 		9BC15DD053F85466BF6CD0E4 /* InventoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 874792A6F1C1551F946003C1 /* InventoryView.swift */; };
+		AA11BB22CC33DD44EE55FF02 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA11BB22CC33DD44EE55FF01 /* Assets.xcassets */; };
 		E1AA58DCF99A5EF981610FBA /* CartCheckoutSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16B4A41EDF65533B93CD66D0 /* CartCheckoutSheet.swift */; };
 		E57412D8C2375FA9AB2E38F3 /* POSStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EF4AFCF5ABF5859963E2FBD /* POSStore.swift */; };
 		F49485DC8D7656758AF4791D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 532FC90AAE5853BBB0CC600D /* ContentView.swift */; };
-		AA11BB22CC33DD44EE55FF02 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA11BB22CC33DD44EE55FF01 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -40,11 +40,11 @@
 		89E684D6762B5D9F9CEE3C2A /* NotificationHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationHelper.swift; sourceTree = "<group>"; };
 		976D96431D1C545B90B28B2D /* PayoffApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PayoffApp.swift; sourceTree = "<group>"; };
 		A3915AEA474450128A0FF229 /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSheet.swift; sourceTree = "<group>"; };
+		AA11BB22CC33DD44EE55FF01 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		AB029444084C5041A33B2708 /* BarcodeScannerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarcodeScannerSheet.swift; sourceTree = "<group>"; };
 		AC8EB8A1B89C583AA073D3D5 /* ScheduleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleView.swift; sourceTree = "<group>"; };
 		C78EA883F16652BDA58679F5 /* CloudSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudSyncService.swift; sourceTree = "<group>"; };
 		F79FC54E85635FC7ADA26D66 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
-		AA11BB22CC33DD44EE55FF01 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -231,10 +231,11 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 2;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				DEVELOPMENT_TEAM = P643M973F6;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Payoff;
+				"INFOPLIST_KEY_ITSAppUsesNonExemptEncryption[sdk=*]" = "";
 				INFOPLIST_KEY_NSCameraUsageDescription = "Scan product barcodes for register and inventory.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -261,12 +262,13 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 2;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				DEVELOPMENT_TEAM = P643M973F6;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Payoff;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				"INFOPLIST_KEY_ITSAppUsesNonExemptEncryption[sdk=*]" = "";
 				INFOPLIST_KEY_NSCameraUsageDescription = "Scan product barcodes for register and inventory.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
